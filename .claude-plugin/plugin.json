@@ -1,0 +1,9 @@
+{
+  "name": "oram",
+  "description": "Manage e-commerce operations and design storefronts in your connected Oram profile.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Oram"
+  },
+  "homepage": "https://oram.software"
+}
