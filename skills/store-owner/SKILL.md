@@ -5,9 +5,9 @@ description: Analyze or operate the connected Oram owner profile's orders, inven
 
 # Manage the connected Oram profile
 
-Start with sunshine_workspace and tell the user which Oram profile is connected. Scope every operation to that profile. An active Oram connection approved by the profile owner is required. Never ask for credentials in chat.
+Start with oram_workspace and tell the user which Oram profile is connected. Scope every operation to that profile. An active Oram connection approved by the profile owner is required. Never ask for credentials in chat.
 
-Use the named Oram tools. Call sunshine_describe_operation before unfamiliar writes. Read current records before changing them and preserve exact IDs, source and account selections, variants, edit_version, revisions, and provider preview tokens. Use qty for order quantity and the tool's documented currency units. Paginate large lists and choose the requested date range. Separate cancelled, confirmed, dispatched, delivered, and returned orders, revenue, and profit. Never invent purchase costs or count ad activity as sales.
+Use the named Oram tools. Call oram_describe_operation before unfamiliar writes. Read current records before changing them and preserve exact IDs, source and account selections, variants, edit_version, revisions, and provider preview tokens. Use qty for order quantity and the tool's documented currency units. Paginate large lists and choose the requested date range. Separate cancelled, confirmed, dispatched, delivered, and returned orders, revenue, and profit. Never invent purchase costs or count ad activity as sales.
 
 Check the tool's business status and data before reporting a result. Report which changes succeeded and which were refused or uncertain. Never retry a write after an uncertain response without reading state first. Obtain fresh authorization if necessary.
 
