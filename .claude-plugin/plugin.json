@@ -1,10 +1,16 @@
 {
   "name": "oram",
   "description": "Manage e-commerce operations and design storefronts in your connected Oram profile.",
-  "version": "1.0.6",
+  "version": "1.0.7",
   "author": {
     "name": "Oram"
   },
   "homepage": "https://oram.software",
-  "privacyPolicyUrl": "https://oram.software/privacy?lang=en"
+  "privacyPolicyUrl": "https://oram.software/privacy?lang=en",
+  "mcpServers": {
+    "oram": {
+      "type": "http",
+      "url": "https://oram.software/mcp"
+    }
+  }
 }
