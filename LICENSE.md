@@ -1,5 +1,5 @@
-Oram Claude Plugin License
+Oram Plugin License
 
-Copyright 2026 Oram. All rights reserved.
+Copyright 2026 Oram. All rights reserved except for the permissions below.
 
 
