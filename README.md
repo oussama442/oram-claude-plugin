@@ -1,8 +1,8 @@
 # Oram
 
-Oram connects Claude to the Oram profile you own. Use it to review orders and delivery activity, inspect product variants and stock, analyze recorded advertising results, and prepare storefront theme drafts with the included Design My Store skill.
+Oram connects Anthropic's assistant to the Oram profile you own. Use it to review orders and delivery activity, inspect product variants and stock, analyze recorded advertising results, and prepare storefront theme drafts with the included Design My Store skill.
 
-Connect with your own Oram account and approve the profile you want Claude to use. You can revoke access in Oram. Advertising and delivery operations depend on the provider connections you have configured. Review the intended changes before making edits, publishing a storefront, or dispatching an order.
+Connect with your own Oram account and approve the profile you want the assistant to use. You can revoke access in Oram. Advertising and delivery operations depend on the provider connections you have configured. Review the intended changes before making edits, publishing a storefront, or dispatching an order.
 
 Example prompts
 
